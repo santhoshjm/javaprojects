@@ -1,0 +1,70 @@
+import java.util.Scanner;
+class Calc{
+    
+    int add(int a,int b){
+        return a+b;
+    }
+    
+    int sub(int a,int b){
+      return a-b;
+    }
+    int mul(int a,int b){
+        return a*b;
+    }
+    int div(int a,int b){
+        return a/b;
+    }
+    int modulus(int a,int b){
+        return a%b;
+    }
+    
+    
+    
+}
+
+
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+		System.out.println("Welcome: ");
+		System.out.println("1.Add");
+		System.out.println("2.Subtract");
+		System.out.println("3.Multiplication");
+	System.out.println("4.Division");
+	System.out.println("5.Modulus");
+	System.out.println("6.Exit");
+			Calc c=new Calc();		
+		System.out.println("Enter your option :");
+		int n=obj.nextInt();
+		
+		if(n==1){
+		    System.out.print("Enter the num 1:");
+		    int x=obj.nextInt();
+		    System.out.print("Enter the num 2:");
+		    int y=obj.nextInt();
+		   System.out.println("The addition is : "+ c.add(x,y));
+		    
+		}
+		
+		else if(n==2){
+		    System.out.print("Enter the num 1:");
+		    int x=obj.nextInt();
+		    System.out.print("Enter the num 2:");
+		    int y=obj.nextInt();
+		   System.out.println("The Subtraction is : "+ c.sub(x,y));
+		    
+		}
+		else if(n==3){
+		    
+		    System.out.print("Enter the num 1:");
+		    int x=obj.nextInt();
+		    System.out.print("Enter the num 2:");
+		    int y=obj.nextInt();
+		   System.out.println("The multiplication is : "+ c.mul(x,y));
+		   
+		
+		}
+		
+	}
+}
